@@ -1,0 +1,10 @@
+[project]
+name = "jobpy"
+version = "0.1.0"
+dependencies = [
+    "httpx",
+    "beautifulsoup4",
+    "sqlalchemy",
+    "pydantic",
+    "loguru"
+]
